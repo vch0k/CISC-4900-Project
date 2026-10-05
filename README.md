@@ -1,5 +1,37 @@
-# CISC-4900-Project
+# System Administration of the Metis Cluster
 
-**This repository is still in the process of being setup, more will be added in the coming days.**
+Vincent Chok - CISC 4900, Fall 2026
+
+Metis is a cluster of physical computers in the Brooklyn College CIS department. My assigned contribution is to rebuild one physical cluster machine as a Debian 13 client node, reinstall its required software, recreate its necessary local configuration, and connect it to the cluster's existing central services. Professor Gross is my supervisor and the source of project requirements and approval.
+
+> [!NOTE]
+> The central NIS/NFS server is already configured. Building or administering that server, or rebuilding every cluster node, is outside the scope of this project.
+
+## System boundary and responsibilities
+
+| Part | Role | My responsibility? |
+| --- | --- | --- |
+| Professor Gross | Supervisor and stakeholder; provides requirements and validates the result | Coordinate and report progress |
+| Assigned physical machine | Debian 13 cluster client node | Install, configure, and test |
+| Existing central servers (Metis & Gomara) | Provides NIS and NFS services | Connect the client; do not rebuild the server |
+| Authorized cluster users | Use the configured machine and shared resources | Verify that their intended access works |
+| Debian package repositories | Source of packages and updates through APT | Configure and use from the client |
+
+### What NIS and NFS do
+
+**NIS (Network Information Service)** provides centralized account and group information to client machines, so the cluster can use consistent user identities and permissions. 
+
+**NFS (Network File System)** lets the client access shared directories and files hosted on the central server as mounted network filesystems. 
+
+## Client-node goals
+
+- Inventory the assigned machine and identify required data, packages, services, network settings, user access, and configuration files before making changes.
+- Preserve necessary local data and settings with an approved backup or recovery plan.
+- Install a minimal Debian 13 system on the assigned physical machine.
+- Configure networking, hostname, SSH access, and required local users or permissions as appropriate.
+- Reinstall the software packages required for the node's role using APT.
+- Recreate and review local configuration files for the new installation. In addition, I will not blindly just copy old settings that might be obsolete or hardware-specific.
+- Configure the machine as an NIS client and an NFS client of the existing central server.
+- Test the node, document the result, and hand it off to Professor Gross.
 
 **Trello Board Link:** https://trello.com/b/3IGl0cox/cisc-4900-project-tracker
