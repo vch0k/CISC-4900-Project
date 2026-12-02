@@ -11,9 +11,9 @@ Metis is a cluster of physical computers in the Brooklyn College CIS department.
 
 | Part | Role | My responsibility? |
 | --- | --- | --- |
-| Professor Gross | Supervisor and stakeholder; provides requirements and validates the result | Coordinate and report progress |
-| Assigned physical machine | Debian 13 cluster client node | Install, configure, and test |
-| Existing central servers (Metis & Gomara) | Provides NIS and NFS services | Connect the client; do not rebuild the server |
+| Professor Gross | Supervisor and stakeholder; He provides the requirements and validates the machines | Coordinate, setup, and report progress |
+| Assigned physical machine (Canary) | Cluster client node | Install, configure, and test |
+| Existing central servers (Metis & Gomara) | Metis provides NIS and Gomara provides NFS services for the nodes | Connect the client machines to these nodes; do not rebuild the server |
 | Authorized cluster users | Use the configured machine and shared resources | Verify that their intended access works |
 | Debian package repositories | Source of packages and updates through APT | Configure and use from the client |
 
