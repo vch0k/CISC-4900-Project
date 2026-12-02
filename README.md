@@ -2,7 +2,7 @@
 
 Vincent Chok - CISC 4900, Fall 2026
 
-Metis is a cluster of physical computers in the Brooklyn College CIS department. My assigned contribution is to rebuild one physical cluster machine as a Debian 13 client node, reinstall its required software, recreate its necessary local configuration, and connect it to the cluster's existing central services. Professor Gross is my supervisor and the source of project requirements and approval.
+The Metis Cluster is a cluster of physical computers in the Brooklyn College CIS department. I was first assigned to rebuild one physical cluster machine aptly named Canary as a new Debian 13 client node, reinstall its required software, recreate its necessary local configuration, and connect it to the cluster's existing central services. Professor Gross is my supervisor and the source of project requirements and approval.
 
 > [!NOTE]
 > The central NIS/NFS server is already configured. Building or administering that server, or rebuilding every cluster node, is outside the scope of this project.
@@ -17,11 +17,12 @@ Metis is a cluster of physical computers in the Brooklyn College CIS department.
 | Authorized cluster users | Use the configured machine and shared resources | Verify that their intended access works |
 | Debian package repositories | Source of packages and updates through APT | Configure and use from the client |
 
-### What NIS and NFS do
+## What NIS and NFS do on the Clusters
 
-**NIS (Network Information Service)** provides centralized account and group information to client machines, so the cluster can use consistent user identities and permissions. 
+**NIS (Network Information Service)** setup as the Master server on Metis node provides the centralized account and group information to connected client machines, so management of the cluster nodes are synced to use the most updated and consistent user identities and permissions. 
 
-**NFS (Network File System)** lets the client access shared directories and files hosted on the central server as mounted network filesystems. 
+**NFS (Network File System)** hosted on the Gomara node, lets the node clients on the network access the shared directories and files hosted on the server needed for the NIS user accounts to work as mounted network filesystems. 
+
 
 ## Client-node goals
 
