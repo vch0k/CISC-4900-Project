@@ -42,6 +42,7 @@ nvidia-smi
 ```
 
 Solution retrieved from: https://fmorenovr.medium.com/how-to-correctly-delete-nvidia-driver-from-your-pc-linux-ce0a74828603
+
 Archived version: https://archive.is/pGBeL
 
 
