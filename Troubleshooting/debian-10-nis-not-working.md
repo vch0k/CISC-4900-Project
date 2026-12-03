@@ -4,7 +4,7 @@ To check if this is the issue for yourself, run this command in the terminal:
 ```
 grep YPBINDARGS /etc/default/nis
 ```
-If grep shows a result, then remove the argument using either vim or nano in the file in `/etc/default/nis`, then restart the nis service by typing `systemctl restart nis` in the terminal or just reboot the system.
+If grep shows a result, then remove the argument from the `YPBINDARGS=` line using either vim or nano in the file `/etc/default/nis`. Then restart the NIS service by typing `systemctl restart nis` in the terminal or just reboot the system.
 
 Link to the offical Debian documentation about this issue under "Upgrade issues": 
 https://wiki.debian.org/NewInBuster
