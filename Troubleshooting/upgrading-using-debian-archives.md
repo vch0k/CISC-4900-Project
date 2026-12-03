@@ -9,4 +9,4 @@ APT::Get::AllowUnauthenticated true;
 
 Once all upgrades using the archived repo is completed, i.e. switching back from archive.debian.org to deb.debian.org, simply delete the file using ``rm ~/etc/apt/apt.conf/99noexpire``.
 
-Solution sourced from: https://www.reddit.com/r/linuxquestions/comments/wp3zwj/problem_with_aptget_update/
+Solution sourced from u/degaart in the comments: https://www.reddit.com/r/linuxquestions/comments/wp3zwj/problem_with_aptget_update/
