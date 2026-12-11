@@ -1,4 +1,4 @@
-To upgrade Debian using the archived repo from **archive.debian.org**, you must create a new file in ``/etc/apt/apt.conf/`` naming it ``99noexpire``.
+To upgrade Debian using the archived repo from **archive.debian.org**, you must create a new file in ``/etc/apt/apt.conf.d/`` naming it ``99noexpire``.
 Using vim or nano, append these lines into the file and save it:
 ```
 Acquire::Check-Valid-Until false;
