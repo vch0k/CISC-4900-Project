@@ -1,0 +1,3 @@
+#!/bin/sh
+iptables -t nat -F POSTROUTING -v
+echo 0 > /proc/sys/net/ipv4/ip_forward
