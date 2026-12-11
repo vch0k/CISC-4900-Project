@@ -1,3 +1,5 @@
+-- To be placed in /etc/wireplumber/main.lua.d directory, if it doesn't exist you must create one.
+
 table.insert(alsa_monitor.rules, {
     matches = {
         { { "device.name", "matches", "alsa_card.pci-0000_0a_02.0*" } },
