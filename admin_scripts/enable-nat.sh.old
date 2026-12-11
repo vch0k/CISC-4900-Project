@@ -1,6 +1,6 @@
 #!/bin/sh
 
-# Append a rule to the POSTROUTING chain of the "nat" table that rewrites the source address of packets leaving through eth1 to 146.245.249.159, and print the added rule.
+# Append a rule to the built-in POSTROUTING chain of the "nat" table that rewrites the source address of packets leaving through eth1 to 146.245.249.159, and print the added rule.
 iptables -t nat -A POSTROUTING -j SNAT -o eth1 --to-source 146.245.249.159 -v
 
 # Turn on IPv4 forwarding so that the kernel passes packets between interfaces instead of dropping them.
